@@ -21,12 +21,12 @@ import (
 	"path/filepath"
 	"strconv"
 
-	"github.com/luxfi/evm/plugin/evm"
-	"github.com/luxfi/evm/plugin/runner"
-	"github.com/luxfi/node/app"
-	"github.com/luxfi/node/config"
-	nodeversion "github.com/luxfi/node/version"
-	luxversion "github.com/luxfi/version"
+	"lux.network/evm/plugin/evm"
+	"lux.network/evm/plugin/runner"
+	"lux.network/node/app"
+	"lux.network/node/config"
+	nodeversion "lux.network/node/version"
+	luxversion "lux.network/version"
 	"github.com/spf13/pflag"
 	"golang.org/x/term"
 )
